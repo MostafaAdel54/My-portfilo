@@ -22,6 +22,7 @@ https://mostafaadel54.github.io/My-portfilo/
 ## 📌 مشاريعي
 
 - [My-first-website](https://github.com/MostafaAdel54/My---first-website) — أول موقع ليا بـ HTML و CSS و JavaScript
+- [مصاريفي — تطبيق مصاريف للطلبة](https://github.com/MostafaAdel54/M.A) — سجل مصروفك وميزانيتك الشهرية، بـ HTML و CSS و JavaScript
 
 ## 🔗 لينكاتي
 
