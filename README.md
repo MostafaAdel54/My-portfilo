@@ -4,6 +4,16 @@
 
 🎬 صاحب قناة يوتيوب **Emotion by Mostafa**: https://www.youtube.com/@mostafa.adel-y5t
 
+## 🌐 الموقع
+
+الموقع ده هو البورتفوليو بتاعي، معمول بـ HTML و CSS في ملف `index.html`.
+
+لتشغيله على الإنترنت، فعّل GitHub Pages من إعدادات المشروع:
+Settings → Pages → Deploy from a branch → Branch: `main` / `/ (root)`
+
+بعدها الموقع هيبقى على:
+https://mostafaadel54.github.io/My-portfilo/
+
 ## 🛠️ بتعلم
 
 - HTML, CSS, JavaScript
